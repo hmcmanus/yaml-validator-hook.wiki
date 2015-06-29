@@ -8,7 +8,7 @@ This plugin checks invalid yaml files which are pushed to a repository. It has n
 Install this plugin from Atlassian Market place.
 
 Insert a picture here of the installed plugin
-![Enabled in settings](![](https://github.com/hmcmanus/yaml-validator-hook.wiki/blob/master/images/EnabledOnRepo.png))
+_Picture of enabled on repository_
 
 ## Enable
 You can enable the plugin on a repository basis. Go to the settings of the repository and in the hooks tab you can enable/disable the plugin:
