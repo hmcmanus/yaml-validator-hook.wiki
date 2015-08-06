@@ -18,3 +18,19 @@ Put a picture here of the plugin enabled on the repository
 ## Push Reject
 
 Put a picture here of the message the user gets when they receive a push reject
+
+## Development
+
+You can develop against this plugin in the normal way you would any Atlassian Plugin, you can see the getting started here: https://developer.atlassian.com/docs/getting-started
+
+### Releasing
+
+When you have commit your changes, tested and built a binary you can release the plugin, with the following commands:
+
+```
+atlas-mvn release:prepare
+```
+and then:
+```
+atlas-mvn release:perform
+```
