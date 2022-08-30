@@ -2,7 +2,7 @@ Welcome to the yaml-validator-hook wiki!
 
 ## Background
 
-This plugin checks invalid yaml files which are pushed to a repository. It has now affect on files which do not have the extension of .yaml.
+This plugin checks invalid yaml files which are pushed to a repository. It has no affect on files which do not have the extension of .yaml.
 
 ## Installation
 Install this plugin from Atlassian Market place.
